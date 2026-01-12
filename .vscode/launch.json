@@ -1,0 +1,43 @@
+{
+    // 使用 IntelliSense 了解相关属性。 
+    // 悬停以查看现有属性的描述。
+    // 欲了解更多信息，请访问: https://go.microsoft.com/fwlink/?linkid=830387
+    "version": "0.2.0",
+    "configurations": [
+    
+        {
+            "type": "java",
+            "name": "Current File",
+            "request": "launch",
+            "mainClass": "${file}"
+        },
+        {
+            "type": "java",
+            "name": "DefaultDatabaseQueryTest",
+            "request": "launch",
+            "mainClass": "cn.iocoder.yudao.module.infra.service.DefaultDatabaseQueryTest",
+            "projectName": "yudao-module-infra"
+        },
+        {
+            "type": "java",
+            "name": "IotGatewayServerApplication",
+            "request": "launch",
+            "mainClass": "cn.iocoder.yudao.module.iot.gateway.IotGatewayServerApplication",
+            "projectName": "yudao-module-iot-gateway"
+        },
+        {
+            "type": "java",
+            "name": "ProjectReactor",
+            "request": "launch",
+            "mainClass": "cn.iocoder.yudao.ProjectReactor",
+            "projectName": "yudao-server"
+        },
+        {
+            "type": "java",
+            "name": "YudaoServerApplication",
+            "request": "launch",
+            "mainClass": "cn.iocoder.yudao.server.YudaoServerApplication",
+            "projectName": "yudao-server"
+        }
+    ]
+}
